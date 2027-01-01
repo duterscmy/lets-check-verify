@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 *.pt
 *.safetensors
+models/
+raw/
+logs/*
+!logs/phrase-accuracy-7736560.log
