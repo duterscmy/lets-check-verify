@@ -2,7 +2,7 @@
 """Inject check / verify / wait / neutral phrases while a model is thinking.
 
 Talks to a running SGLang server with token ids, so the prefix of every
-continuation is exactly what the model wrote. Three modes:
+continuation is exactly what the model wrote. Four modes:
 
 end       s1-style. Generate one ordinary thinking trace; whenever the model
           emits </think>, drop it, append the phrase and let it think on, up to
@@ -12,6 +12,17 @@ end       s1-style. Generate one ordinary thinking trace; whenever the model
 interval  During thinking. After every --interval tokens, at the next blank
           line, append the phrase, at most --cap times; then run to the end.
 bias      Constant logit bias on the phrase's tokens during thinking.
+alphaone  AlphaOne's schedule (arXiv 2505.24863 and its released code) under a
+          total budget of --total-budget tokens, thinking plus answer. Before
+          the alpha moment T_m the phrase is put after a blank line with
+          probability 1 - t/T_m; after it the first "Wait" the model writes is
+          replaced by </think>. T_m = 1.4 x the average thinking length the
+          authors hard-coded for their 1.5B model. Conditions: "<phrase>+end"
+          both phases, "<phrase>" first phase only, "end" second phase only.
+          "<phrase>/250" leaves at least 250 tokens between insertions; without
+          it almost every early blank line gets the phrase, which "Wait"
+          survives but which sends longer phrases into endless repetition.
+          A trace that does not reach </think> within the budget has no answer.
 
 One JSON line per trace is appended to --output; finished traces are skipped
 on restart.
@@ -24,6 +35,7 @@ import asyncio
 import gzip
 import hashlib
 import json
+import random
 import re
 import time
 from pathlib import Path
@@ -45,6 +57,9 @@ PHRASES = {
     "verify": "Let me verify",
     "neutral": "Let me continue",
 }
+# Phrases as the model itself writes them, for the alphaone mode.
+NATURAL = {"wait": "Wait", "check": "But let me check", "verify": "But let me verify"}
+ALPHA_MOMENT = {"aime24": 6300, "amc23": 4200, "math500": 3430}
 BIAS_WORDS = {"wait": ["wait", "Wait"], "check": ["check", "Check"], "verify": ["verify", "Verify"]}
 SUFFIX = "\n\nPlease reason step by step, and put your final answer within \\boxed{}."
 COUNT_RES = {
@@ -208,6 +223,50 @@ class Runner:
         think, truncated = await self.think(prompt, self.args.max_think, seed_of(key, "think"), bias=bias)
         return await self.finish(key, prompt, think, label, truncated, {"bias_tokens": bias})
 
+    async def run_alphaone(self, key, prompt, label, condition):
+        total, moment = self.args.total_budget, ALPHA_MOMENT[key[0]]
+        name = condition.removesuffix("end").removesuffix("+")
+        name, _, gap = name.partition("/")
+        gap = int(gap or 0)
+        force_end = condition.endswith("end")
+        rng = random.Random(seed_of(key, "insert"))
+        think, positions, ended, forced, step = [], [], False, False, 0
+        if name:
+            phrase = self.encode(NATURAL[name])
+            while not ended and len(think) < moment:
+                step += 1
+                new, ended, reason = await self.generate(
+                    prompt + think, moment - len(think), seed_of(key, step), stop_ids=[self.end_think], stop=["\n\n"]
+                )
+                think += new
+                at_break = reason == "stop" and not ended
+                spaced = not positions or len(think) - positions[-1] >= gap
+                if at_break and spaced and rng.random() < 1 - len(think) / moment:
+                    positions.append(len(think))
+                    think = think + phrase
+        elif force_end:
+            think, ended, _ = await self.generate(prompt, moment, seed_of(key, "first"), stop_ids=[self.end_think])
+        if not ended and len(think) < total:
+            words = {ids[0] for w in ("Wait", " Wait") if len(ids := self.encode(w)) == 1} if force_end else set()
+            new, ended, _ = await self.generate(
+                prompt + think, total - len(think), seed_of(key, "tail"), stop_ids=[self.end_think, *words]
+            )
+            if new and new[-1] in words:
+                new, ended, forced = new[:-1], True, True
+            think += new
+        text = self.tok.decode(think)
+        room = total - len(think) - 2
+        if ended and room > 0:
+            new, _, _ = await self.generate(
+                prompt + think + [self.end_think] + self.encode("\n\n"), room, seed_of(key, "ans")
+            )
+            answer = self.tok.decode(new)
+            result = {"correct": bool(grade_answer_verl(answer, label)), "pred": extract_answer(answer), "answer_tokens": len(new)}
+        else:
+            result = {"correct": False, "pred": None, "answer_tokens": 0}
+        return {**result, "think_tokens": len(think), "truncated": not ended, "forced_end": forced, "inserted": len(positions),
+                "positions": positions, "counts": self.counts(text), "text": text}
+
     async def finish(self, key, prompt, think, label, truncated, extra):
         result = await self.answer(prompt, think, label, seed_of(key, "ans"))
         text = self.tok.decode(think)
@@ -226,6 +285,8 @@ class Runner:
                         conditions = [("end", None)]
                     elif args.mode == "interval":
                         conditions = [(p, c) for p in args.phrases for c in args.caps]
+                    elif args.mode == "alphaone":
+                        conditions = [(c, args.total_budget) for c in args.conditions]
                     else:
                         conditions = [(p, b) for p in args.phrases if p in BIAS_WORDS for b in args.biases]
                     for name, value in conditions:
@@ -256,6 +317,8 @@ class Runner:
                             body = await self.run_end(key, prompt, label)
                         elif args.mode == "interval":
                             body = await self.run_interval(key, prompt, label, name, value)
+                        elif args.mode == "alphaone":
+                            body = await self.run_alphaone(key, prompt, label, name)
                         else:
                             body = await self.run_bias(key, prompt, label, name, value)
                     except Exception as error:  # keep the other traces; reported and non-zero exit below
@@ -276,7 +339,7 @@ class Runner:
 
 def parse_args():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mode", choices=["end", "interval", "bias"], required=True)
+    parser.add_argument("--mode", choices=["end", "interval", "bias", "alphaone"], required=True)
     parser.add_argument("--endpoint", required=True)
     parser.add_argument("--model-path", required=True)
     parser.add_argument("--data-root", type=Path, required=True)
@@ -290,6 +353,8 @@ def parse_args():
     parser.add_argument("--interval", type=int, default=1000)
     parser.add_argument("--caps", type=int, nargs="+", default=[4, 16])
     parser.add_argument("--biases", type=float, nargs="+", default=[1.0, 2.0, 4.0])
+    parser.add_argument("--conditions", nargs="+", default=["end", "wait+end", "wait/250+end", "check/250+end", "verify/250+end", "wait/250", "check/250", "verify/250"])
+    parser.add_argument("--total-budget", type=int, default=8192)
     parser.add_argument("--max-think", type=int, default=32768)
     parser.add_argument("--answer-tokens", type=int, default=4096)
     parser.add_argument("--temperature", type=float, default=0.6)
