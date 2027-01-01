@@ -1,0 +1,7 @@
+{
+  "dataset": "HuggingFaceH4/MATH-500",
+  "output": "math-500.jsonl",
+  "revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "rows": 500,
+  "split": "test"
+}

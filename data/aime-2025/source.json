@@ -1,0 +1,7 @@
+{
+  "dataset": "zhuzilin/aime-2025",
+  "output": "aime-2025.jsonl",
+  "revision": "3d2ffb246285920641112d03a9c23218db4de9b7",
+  "rows": 30,
+  "split": "train"
+}

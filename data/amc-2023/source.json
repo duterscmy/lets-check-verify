@@ -1,0 +1,7 @@
+{
+  "dataset": "math-ai/amc23",
+  "output": "amc-2023.jsonl",
+  "revision": "80815d37005feb82cd7f8fbc6901d5d3eff43057",
+  "rows": 40,
+  "split": "test"
+}

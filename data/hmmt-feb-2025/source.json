@@ -1,0 +1,7 @@
+{
+  "dataset": "MathArena/hmmt_feb_2025",
+  "output": "hmmt-feb-2025.jsonl",
+  "revision": "6fdc4277120810ff75aa22d2d5489b91f7a262a1",
+  "rows": 30,
+  "split": "train"
+}

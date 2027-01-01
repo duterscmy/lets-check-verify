@@ -1,0 +1,206 @@
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 627.62 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-bernoulli-alltoken-gradnorm-matched-step39-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 627.62 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-bernoulli-alltoken-gradnorm-matched-step39-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    627.6 MB  qwen3-1.7b-4b-bernoulli-alltoken-gradnorm-matched-step39-eval32768/aime-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 542.85 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-bernoulli-alltoken-gradnorm-matched-step39-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 542.85 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-bernoulli-alltoken-gradnorm-matched-step39-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    542.9 MB  qwen3-1.7b-4b-bernoulli-alltoken-gradnorm-matched-step39-eval32768/hmmt-amc-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 341.07 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/aime24/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 341.07 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/aime24/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    341.1 MB  qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/aime24/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 310.60 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/aime25/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 310.60 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/aime25/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    310.6 MB  qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/aime25/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 324.46 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/hmmt25/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 324.46 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/hmmt25/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    324.5 MB  qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/hmmt25/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 228.75 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/amc23/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 228.75 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/amc23/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    228.7 MB  qwen3-1.7b-opd-bernoulli-s1234-step39-maxlen38912/amc23/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 846.06 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-balanced-bernoulli-a0.5-b10-w5-step39-expanded-32768/remaining32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 846.06 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-balanced-bernoulli-a0.5-b10-w5-step39-expanded-32768/remaining32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    846.1 MB  qwen3-1.7b-4b-balanced-bernoulli-a0.5-b10-w5-step39-expanded-32768/remaining32/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 524.72 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-poweropd-a5-paper1500-step1499-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 524.72 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-poweropd-a5-paper1500-step1499-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    524.7 MB  qwen3-1.7b-4b-poweropd-a5-paper1500-step1499-eval32768/aime-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 444.97 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-poweropd-a5-paper1500-step1499-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 444.97 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-poweropd-a5-paper1500-step1499-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    445.0 MB  qwen3-1.7b-4b-poweropd-a5-paper1500-step1499-eval32768/hmmt-amc-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 443.79 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-poweropd-a5-step59-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 443.79 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-poweropd-a5-step59-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    443.8 MB  qwen3-1.7b-4b-poweropd-a5-step59-eval32768/aime-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 349.91 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-poweropd-a5-step59-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 349.91 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-poweropd-a5-step59-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    349.9 MB  qwen3-1.7b-4b-poweropd-a5-step59-eval32768/hmmt-amc-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 396.94 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-poweropd-a5-update-matched-step119-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 396.94 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-poweropd-a5-update-matched-step119-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    396.9 MB  qwen3-1.7b-4b-poweropd-a5-update-matched-step119-eval32768/aime-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 331.95 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-poweropd-a5-update-matched-step119-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 331.95 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-poweropd-a5-update-matched-step119-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    332.0 MB  qwen3-1.7b-4b-poweropd-a5-update-matched-step119-eval32768/hmmt-amc-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 432.97 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-hybrid-p0p5-step79-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 432.97 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-hybrid-p0p5-step79-eval32768/aime-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    433.0 MB  qwen3-1.7b-4b-hybrid-p0p5-step79-eval32768/aime-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 336.82 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-hybrid-p0p5-step79-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 336.82 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-hybrid-p0p5-step79-eval32768/hmmt-amc-pair/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    336.8 MB  qwen3-1.7b-4b-hybrid-p0p5-step79-eval32768/hmmt-amc-pair/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 279.18 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-sure-a1-step39-aime24-a32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 279.18 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-sure-a1-step39-aime24-a32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    279.2 MB  qwen3-1.7b-4b-sure-a1-step39-aime24-a32/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 170.89 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-sure-a1-step179-aime24-a32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 170.89 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-sure-a1-step179-aime24-a32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    170.9 MB  qwen3-1.7b-4b-sure-a1-step179-aime24-a32/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 449.53 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-4b-sure-a1-step139-expanded-32768/remaining32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 449.53 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-4b-sure-a1-step139-expanded-32768/remaining32/rollout_data only has 0.00 MB free disk space.
+  warnings.warn(
+    449.5 MB  qwen3-1.7b-4b-sure-a1-step139-expanded-32768/remaining32/rollout_data/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 476.07 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-opd-topk-forward-kl-k32-all-200-s1234-best-expanded-rollouts/remaining32 only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 476.07 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-opd-topk-forward-kl-k32-all-200-s1234-best-expanded-rollouts/remaining32 only has 0.00 MB free disk space.
+  warnings.warn(
+    476.1 MB  qwen3-1.7b-opd-topk-forward-kl-k32-all-200-s1234-best-expanded-rollouts/remaining32/eval_0.pt
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 450.12 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/.cache/huggingface/download/qwen3-1.7b-opd-topk-reverse-kl-k32-all-200-s1234-best-expanded-rollouts/remaining32 only has 0.00 MB free disk space.
+  warnings.warn(
+/home/mingyu/miniconda3/envs/opsa-slime/lib/python3.12/site-packages/huggingface_hub/file_download.py:769: UserWarning: Not enough free disk space to download the file. The expected file size is: 450.12 MB. The target location /nobackup/proj/disk/ehpc-reg-2026r01-278/personal/mingyu/opsa/results/qwen3-1.7b-opd-topk-reverse-kl-k32-all-200-s1234-best-expanded-rollouts/remaining32 only has 0.00 MB free disk space.
+  warnings.warn(
+    450.1 MB  qwen3-1.7b-opd-topk-reverse-kl-k32-all-200-s1234-best-expanded-rollouts/remaining32/eval_0.pt
+DOWNLOADED 20 files, 8.31 GB
+bernoulli-scale-matched-step39                {'aime24': 960, 'aime25': 960}
+bernoulli-scale-matched-step39                {'hmmt25': 960, 'amc23': 1280}
+bernoulli-step39-cap38912                     {'aime24': 960}
+bernoulli-step39-cap38912                     {'aime25': 960}
+bernoulli-step39-cap38912                     {'hmmt25': 960}
+bernoulli-step39-cap38912                     {'amc23': 1280}
+balanced-bernoulli-step39                     {'aime25': 960, 'hmmt25': 960, 'amc23': 1280}
+poweropd-1500step                             {'aime24': 960, 'aime25': 960}
+poweropd-1500step                             {'hmmt25': 960, 'amc23': 1280}
+poweropd-step59                               {'aime24': 960, 'aime25': 960}
+poweropd-step59                               {'hmmt25': 960, 'amc23': 1280}
+poweropd-update-matched-step119               {'aime24': 960, 'aime25': 960}
+poweropd-update-matched-step119               {'hmmt25': 960, 'amc23': 1280}
+hybrid-step79                                 {'aime24': 960, 'aime25': 960}
+hybrid-step79                                 {'hmmt25': 960, 'amc23': 1280}
+sure-step39                                   {'aime24': 960}
+sure-step179                                  {'aime24': 960}
+sure-step139                                  {'aime25': 960, 'hmmt25': 960, 'amc23': 1280}
+topk-forward-step79                           {'aime25': 960, 'hmmt25': 960, 'amc23': 1280}
+topk-reverse-step99                           {'aime25': 960, 'hmmt25': 960, 'amc23': 1280}
+
+== within problem, finished answers, whole ==
+wait                       strata  517 correct 1.988 incorrect 2.040 diff -0.052 [-0.168,+0.056] pos 0.50 auc 0.500 holm 1.0
+check_verify               strata  517 correct 0.799 incorrect 0.673 diff +0.126 [+0.069,+0.183] pos 0.65 auc 0.574 holm 1.6331685807180718e-14
+self_negation              strata  517 correct 0.526 incorrect 0.648 diff -0.122 [-0.185,-0.067] pos 0.38 auc 0.450 holm 6.588508520788877e-11
+switch_approach            strata  517 correct 0.237 incorrect 0.381 diff -0.144 [-0.190,-0.103] pos 0.28 auc 0.403 holm 8.777090822331323e-31
+conclusion                 strata  517 correct 0.309 incorrect 0.325 diff -0.016 [-0.050,+0.014] pos 0.47 auc 0.504 holm 1.0
+so                         strata  517 correct 9.941 incorrect 9.916 diff +0.025 [-0.259,+0.300] pos 0.54 auc 0.522 holm 0.7258518878179943
+but                        strata  517 correct 5.633 incorrect 6.565 diff -0.933 [-1.245,-0.598] pos 0.32 auc 0.403 holm 1.686523252989246e-25
+actually                   strata  517 correct 0.188 incorrect 0.190 diff -0.002 [-0.022,+0.016] pos 0.54 auc 0.505 holm 0.7132950092915409
+mistake / error / wrong    strata  517 correct 0.251 incorrect 0.359 diff -0.107 [-0.162,-0.059] pos 0.35 auc 0.440 holm 1.7064057835375685e-14
+let me re- / go back       strata  517 correct 0.087 incorrect 0.099 diff -0.012 [-0.022,-0.002] pos 0.45 auc 0.471 holm 0.08155512916367665
+alternatively              strata  517 correct 0.153 incorrect 0.226 diff -0.073 [-0.101,-0.046] pos 0.33 auc 0.430 holm 3.15499265900261e-17
+another approach           strata  517 correct 0.017 incorrect 0.015 diff +0.002 [-0.001,+0.006] pos 0.35 auc 0.496 holm 0.7258518878179943
+let me try                 strata  517 correct 0.064 incorrect 0.137 diff -0.073 [-0.095,-0.051] pos 0.21 auc 0.399 holm 3.7970146958937345e-36
+try again / start over     strata  517 correct 0.004 incorrect 0.004 diff -0.000 [-0.001,+0.001] pos 0.23 auc 0.493 holm 0.6775825572553977
+therefore / thus / hence   strata  517 correct 0.309 incorrect 0.325 diff -0.016 [-0.053,+0.015] pos 0.47 auc 0.504 holm 1.0
+-- fixed_effects, whole --
+wait               +0.0254 [+0.0120,+0.0391]
+check_verify       +0.0310 [+0.0174,+0.0454]
+self_negation      -0.0105 [-0.0223,+0.0015]
+switch_approach    -0.0500 [-0.0622,-0.0365]
+conclusion         -0.0114 [-0.0222,+0.0013]
+so                 +0.0128 [-0.0028,+0.0306]
+but                -0.0586 [-0.0787,-0.0400]
+-- fixed_effects_with_length, whole --
+wait               +0.0308 [+0.0186,+0.0444]
+check_verify       +0.0303 [+0.0169,+0.0432]
+self_negation      +0.0006 [-0.0116,+0.0139]
+switch_approach    -0.0455 [-0.0576,-0.0335]
+conclusion         -0.0174 [-0.0279,-0.0044]
+so                 +0.0085 [-0.0066,+0.0263]
+but                -0.0412 [-0.0612,-0.0239]
+log_length         -0.0462 [-0.0658,-0.0254]
+-- terciles, whole --
+wait [0.556, 0.58, 0.547]
+check_verify [0.51, 0.59, 0.585]
+self_negation [0.556, 0.612, 0.504]
+switch_approach [0.56, 0.631, 0.442]
+conclusion [0.523, 0.612, 0.538]
+so [0.548, 0.573, 0.565]
+but [0.611, 0.576, 0.498]
+
+== within problem, finished answers, pre ==
+wait                       strata  517 correct 1.990 incorrect 2.054 diff -0.064 [-0.173,+0.035] pos 0.48 auc 0.495 holm 0.7483742903953067
+check_verify               strata  517 correct 0.784 incorrect 0.655 diff +0.129 [+0.072,+0.190] pos 0.65 auc 0.575 holm 5.878061242520752e-16
+self_negation              strata  517 correct 0.520 incorrect 0.635 diff -0.115 [-0.173,-0.062] pos 0.38 auc 0.452 holm 5.6007726597814713e-11
+switch_approach            strata  517 correct 0.236 incorrect 0.376 diff -0.140 [-0.185,-0.100] pos 0.27 auc 0.407 holm 1.9435797887513943e-30
+conclusion                 strata  517 correct 0.286 incorrect 0.295 diff -0.009 [-0.042,+0.023] pos 0.50 auc 0.517 holm 1.0
+so                         strata  517 correct 10.009 incorrect 10.046 diff -0.037 [-0.323,+0.260] pos 0.52 auc 0.514 holm 1.0
+but                        strata  517 correct 5.632 incorrect 6.522 diff -0.890 [-1.177,-0.602] pos 0.32 auc 0.407 holm 8.366415651063791e-25
+actually                   strata  517 correct 0.191 incorrect 0.191 diff -0.000 [-0.021,+0.020] pos 0.54 auc 0.510 holm 0.26315653022511565
+mistake / error / wrong    strata  517 correct 0.242 incorrect 0.343 diff -0.101 [-0.146,-0.059] pos 0.33 auc 0.440 holm 1.2528702932678446e-15
+let me re- / go back       strata  517 correct 0.087 incorrect 0.100 diff -0.014 [-0.024,-0.004] pos 0.45 auc 0.470 holm 0.035120163750121884
+alternatively              strata  517 correct 0.153 incorrect 0.225 diff -0.071 [-0.102,-0.046] pos 0.32 auc 0.432 holm 1.6599491490177035e-17
+another approach           strata  517 correct 0.015 incorrect 0.014 diff +0.001 [-0.002,+0.005] pos 0.33 auc 0.496 holm 1.0
+let me try                 strata  517 correct 0.064 incorrect 0.134 diff -0.070 [-0.091,-0.050] pos 0.23 auc 0.408 holm 3.991272063336361e-34
+try again / start over     strata  517 correct 0.004 incorrect 0.004 diff -0.000 [-0.001,+0.001] pos 0.23 auc 0.493 holm 0.5496914981525641
+therefore / thus / hence   strata  517 correct 0.286 incorrect 0.295 diff -0.009 [-0.044,+0.022] pos 0.50 auc 0.517 holm 1.0
+-- fixed_effects, pre --
+wait               +0.0217 [+0.0084,+0.0348]
+check_verify       +0.0316 [+0.0180,+0.0445]
+self_negation      -0.0103 [-0.0223,+0.0036]
+switch_approach    -0.0479 [-0.0602,-0.0360]
+conclusion         -0.0087 [-0.0204,+0.0037]
+so                 +0.0081 [-0.0063,+0.0251]
+but                -0.0529 [-0.0712,-0.0361]
+-- fixed_effects_with_length, pre --
+wait               +0.0264 [+0.0141,+0.0397]
+check_verify       +0.0316 [+0.0191,+0.0452]
+self_negation      -0.0007 [-0.0138,+0.0132]
+switch_approach    -0.0439 [-0.0550,-0.0318]
+conclusion         -0.0144 [-0.0264,-0.0031]
+so                 +0.0050 [-0.0095,+0.0212]
+but                -0.0377 [-0.0560,-0.0210]
+log_length         -0.0404 [-0.0587,-0.0201]
+-- terciles, pre --
+wait [0.555, 0.585, 0.543]
+check_verify [0.505, 0.596, 0.583]
+self_negation [0.555, 0.615, 0.502]
+switch_approach [0.548, 0.637, 0.438]
+conclusion [0.514, 0.613, 0.546]
+so [0.553, 0.571, 0.561]
+but [0.61, 0.574, 0.5]
+PHRASE ACCURACY ANALYSIS DONE
